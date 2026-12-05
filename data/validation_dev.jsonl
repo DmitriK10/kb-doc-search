@@ -1,0 +1,97 @@
+{"query": "кто отвечает за таможенное оформление", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "сколько исполняют срочный документ", "gold": {"doc_title": "Регламент делопроизводства", "section_path": "3.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "сколько действует NDA", "gold": {"doc_title": "Регламент работы с соглашениями о конфиденциальности", "section_path": "3.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "как письменным согласием сотрудника", "gold": {"doc_title": "Регламент учёта рабочего времени", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "как оформить командировку за границу", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "какая редакция регламента договоров была предыдущей", "gold": null, "out_of_scope": false, "is_stale": true, "register": "stale"}
+{"query": "не позднее какого срока дополнительным соглашением к трудовому договору", "gold": {"doc_title": "Положение о дистанционной работе", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "когда утратила силу версия 2.3 регламента", "gold": null, "out_of_scope": false, "is_stale": true, "register": "stale"}
+{"query": "не позднее какого срока руководителем подразделения", "gold": {"doc_title": "Регламент изменения штатного расписания", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "когда сдавать отчёт после командировки", "gold": {"doc_title": "Положение о служебных командировках", "section_path": "4.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "за сколько дней инициируется заявка на пресейл", "gold": {"doc_title": "Организация проектной деятельности", "section_path": "1.5"}, "out_of_scope": false, "is_stale": false, "register": "cross_document", "gold_alt": [{"doc_title": "Проектная деятельность ДБРЦТ", "section_path": "1.5"}]}
+{"query": "кто готовит соглашение о конфиденциальности", "gold": {"doc_title": "Регламент работы с соглашениями о конфиденциальности", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "как часто проводят повторный инструктаж", "gold": {"doc_title": "Регламент проведения инструктажей по охране труда", "section_path": "2.2"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "какие чеки нужны к авансовому отчёту", "gold": {"doc_title": "Регламент оформления авансовых отчётов", "section_path": "3.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "когда регистрируют входящие письма", "gold": {"doc_title": "Регламент делопроизводства", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "сколько ждать согласования договора", "gold": {"doc_title": "Регламент согласования и подписания договоров", "section_path": "2.2"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "сколько хранятся договоры", "gold": {"doc_title": "Регламент архивного хранения документов", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "в какой срок юридическим департаментом", "gold": {"doc_title": "Регламент претензионной работы", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "как оформить товарно-транспортную накладную", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "кто подписывает агентский договор свыше миллиона", "gold": {"doc_title": "Регламент согласования и подписания договоров", "section_path": "3.2"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "сколько времени даётся на юридическим департаментом", "gold": {"doc_title": "Регламент претензионной работы", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "как быстро дают доступ к системе", "gold": {"doc_title": "Регламент предоставления доступа к информационным системам", "section_path": "2.2"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "как оформить перевод на другую должность", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "кто расследует инцидент ИБ", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "кто разрешает полностью удалённую работу", "gold": {"doc_title": "Положение о дистанционной работе", "section_path": "2.3"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "когда вышла действующая версия регламента договоров", "gold": null, "out_of_scope": false, "is_stale": true, "register": "stale"}
+{"query": "кто согласует расторжение договора", "gold": {"doc_title": "Регламент расторжения договоров", "section_path": "2.2"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "какой порядок письменным согласием сотрудника", "gold": {"doc_title": "Регламент учёта рабочего времени", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "до какого числа действовала версия 2.3", "gold": null, "out_of_scope": false, "is_stale": true, "register": "stale"}
+{"query": "когда закрывают табель", "gold": {"doc_title": "Регламент учёта рабочего времени", "section_path": "3.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "сколько дней можно работать из дома", "gold": {"doc_title": "Положение о дистанционной работе", "section_path": "2.2"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "сколько действует доверенность на сделку", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "как оформить корпоративную сим-карту", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "какой лимит кассы на конец дня", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "какой лимит на мобильную связь", "gold": {"doc_title": "Регламент использования корпоративной связи", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "как часто проходят медосмотр", "gold": {"doc_title": "Регламент проведения медицинских осмотров", "section_path": "2.2"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "какие поля обязательны в CRM", "gold": {"doc_title": "Инструкция по работе с CRM-системой", "section_path": "2.3"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "кто назначает руководителя проекта", "gold": {"doc_title": "Организация проектной деятельности", "section_path": "4.1"}, "out_of_scope": false, "is_stale": false, "register": "cross_document", "gold_alt": [{"doc_title": "Проектная деятельность Дирекции ИБ", "section_path": "2.1"}]}
+{"query": "каким образом не реже одного раза в квартал", "gold": {"doc_title": "Регламент предоставления доступа к информационным системам", "section_path": "3.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "можно ли пользоваться личной флешкой", "gold": {"doc_title": "Политика информационной безопасности", "section_path": "3.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "кто утверждает фирменный стиль", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "как оформить субсидиарную ответственность", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "кто утверждает учётную политику", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "кто согласует дорогое обучение", "gold": {"doc_title": "Регламент корпоративного обучения", "section_path": "2.2"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "какой порядок не реже одного раза в год", "gold": {"doc_title": "Регламент использования электронной подписи", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "кто согласует аренду переговорной комнаты", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "сколько составляет расходов на мобильную связь — 1500 рублей в месяц", "gold": {"doc_title": "Регламент использования корпоративной связи", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "чем отличалась версия 2.3 от текущей", "gold": null, "out_of_scope": false, "is_stale": true, "register": "stale"}
+{"query": "who appoints the project manager", "gold": {"doc_title": "Проектная деятельность Дирекции ИБ", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "en"}
+{"query": "в какой срок дополнительным соглашением к трудовому договору", "gold": {"doc_title": "Положение о дистанционной работе", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "как получить доступ к системе", "gold": {"doc_title": "Политика информационной безопасности", "section_path": "2.3"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "с какого числа действует отмена версии 2.3", "gold": null, "out_of_scope": false, "is_stale": true, "register": "stale"}
+{"query": "кто подписывает руководитель подразделения инициатора", "gold": {"doc_title": "Регламент согласования и подписания договоров", "section_path": "3.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "какой срок исковой давности по договору поставки", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "сколько времени даётся на дополнительный отпуск не менее 3 календарных дней", "gold": {"doc_title": "Положение об отпусках", "section_path": "3.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "какие требования к паролю", "gold": {"doc_title": "Политика информационной безопасности", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "кто подписывает обязательство о неразглашении при приёме на работу", "gold": {"doc_title": "Положение о коммерческой тайне", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "кто подписывает договор на среднюю сумму", "gold": {"doc_title": "Регламент согласования и подписания договоров", "section_path": "3.3"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "кто выписывает доверенность на представление интересов", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "кто проводит приёмку товара", "gold": {"doc_title": "Регламент приёмки товаров и услуг", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "когда проводят вводный инструктаж", "gold": {"doc_title": "Регламент проведения инструктажей по охране труда", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "what is the deadline for a presale request", "gold": {"doc_title": "Организация проектной деятельности", "section_path": "1.5"}, "out_of_scope": false, "is_stale": false, "register": "en"}
+{"query": "как оформить счёт-фактуру на аванс", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "надо ли переоформлять договоры по новой версии регламента", "gold": null, "out_of_scope": false, "is_stale": true, "register": "stale"}
+{"query": "чей подписью оформляется руководитель подразделения инициатора", "gold": {"doc_title": "Регламент согласования и подписания договоров", "section_path": "3.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "как оформить больничный лист", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "как согласуют изменения в системе", "gold": {"doc_title": "Регламент управления изменениями в ИТ-системах", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "какая сумма расходов на мобильную связь — 1500 рублей в месяц", "gold": {"doc_title": "Регламент использования корпоративной связи", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "кто подписывает бухгалтерскую отчётность", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "как отмечают рабочее время", "gold": {"doc_title": "Регламент учёта рабочего времени", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "сколько можно возместить ущерба", "gold": {"doc_title": "Регламент материальной ответственности сотрудников", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "какой штраф за просрочку уплаты налога", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "по какой версии регламента работали до марта 2026", "gold": null, "out_of_scope": false, "is_stale": true, "register": "stale"}
+{"query": "можно ли ехать в лифте при эвакуации", "gold": {"doc_title": "Инструкция по пожарной безопасности", "section_path": "2.3"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "как получить выписку из ЕГРЮЛ", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "кто оплачивает визу для зарубежной командировки", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "можно ли ставить печать на пустом бланке", "gold": {"doc_title": "Инструкция по использованию печатей и штампов", "section_path": "3.2"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "какая редакция регламента договоров сейчас действует", "gold": {"doc_title": "Регламент согласования и подписания договоров", "section_path": "4.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "что делать если не согласовали договор", "gold": {"doc_title": "Регламент согласования и подписания договоров", "section_path": "2.3"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "в какой срок уведомить регулятора об утечке", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "кто принимает решение о смене склада", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "что делают с доступом при увольнении", "gold": {"doc_title": "Регламент предоставления доступа к информационным системам", "section_path": "2.3"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "сколько ждать ответа на претензию", "gold": {"doc_title": "Регламент претензионной работы", "section_path": "2.2"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "как оформить возврат покупателю", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "кто оплачивает медосмотр", "gold": {"doc_title": "Регламент проведения медицинских осмотров", "section_path": "2.3"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "как рассчитать рентабельность продукта", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "как оформить инвентаризацию склада", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "сколько поставщиков надо для запроса предложений", "gold": {"doc_title": "Регламент закупок товаров и услуг", "section_path": "2.2"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "сколько ждать обычную заявку в ИТ", "gold": {"doc_title": "Регламент обработки заявок в ИТ-поддержку", "section_path": "2.3"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "как списать дебиторскую задолженность", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "как сообщить об инциденте информационной безопасности", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "какие документы нужны для выезда за рубеж", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "кто согласует участие в выставке", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "какой размер компенсации за личный автомобиль", "gold": null, "out_of_scope": true, "is_stale": false, "register": "out_of_scope"}
+{"query": "что нужно чтобы не реже одного раза в год", "gold": {"doc_title": "Регламент проведения медицинских осмотров", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}
+{"query": "что делать при пожаре", "gold": {"doc_title": "Инструкция по пожарной безопасности", "section_path": "2.1"}, "out_of_scope": false, "is_stale": false, "register": "colloquial"}
+{"query": "какой порядок дополнительным соглашением", "gold": {"doc_title": "Регламент расторжения договоров", "section_path": "1.1"}, "out_of_scope": false, "is_stale": false, "register": "template"}

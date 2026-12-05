@@ -369,7 +369,8 @@ scripts/      export_onnx, gen_corpus, index_corpus, gen_validation,
               enrich_gold, eval, gen_query_logs, cluster_whitespots,
               smoke_db, test_schema
 tests/        test_fusion.py
-data/         validation_all.jsonl (166 вопросов), corpus/ (генерируется)
+data/         validation_all.jsonl (166 вопросов: dev 97 + test 69),
+              validation_dev.jsonl, validation_test.jsonl, corpus/ (генерируется)
 ```
 
 ---

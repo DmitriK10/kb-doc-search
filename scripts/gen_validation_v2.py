@@ -529,6 +529,31 @@ def main() -> int:
         print(f"{name:24s} всего={len(split):3d} "
               f"in-scope={n_in:3d} out-of-scope={n_out:2d} stale={n_st}")
 
+    # Единый файл со всем набором: dev + test с полем split.
+    #
+    # Раньше validation_all.jsonl собирали руками, и он разъехался с
+    # генератором: в репозитории лежали 75 вопросов старой версии, а
+    # README ссылался на 166. Теперь файл пишется здесь и всегда совпадает
+    # с dev/test по построению.
+    all_rows = []
+    for split_name, split in (("dev", dev), ("test", test)):
+        for rec in split:
+            row = {"query": rec["query"], "split": split_name}
+            for key in ("out_of_scope", "is_stale", "register", "gold"):
+                if key in rec:
+                    row[key] = rec[key]
+            all_rows.append(row)
+
+    all_path = out_dir / "validation_all.jsonl"
+    all_path.write_text(
+        "\n".join(json.dumps(r, ensure_ascii=False) for r in all_rows) + "\n",
+        encoding="utf-8",
+    )
+    n_dev = sum(1 for r in all_rows if r["split"] == "dev")
+    n_test = sum(1 for r in all_rows if r["split"] == "test")
+    print(f"{all_path.name:24s} всего={len(all_rows):3d} "
+          f"dev={n_dev:2d} test={n_test:2d}")
+
     print(f"\nвсего: {len(records)}")
     return 0
 
