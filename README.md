@@ -312,7 +312,7 @@ uvicorn app.main:app --host 127.0.0.1 --port 8090 --workers 1
 ```bash
 python scripts/smoke_db.py  --dsn "$DSN" --mode fts    # 28 проверок
 python scripts/test_schema.py --dsn "$DSN"             # 20 проверок
-python tests/test_fusion.py                            # 21 проверка
+python tests/test_fusion.py                            # 22 проверки
 
 python scripts/gen_validation_v2.py                    # 166 вопросов, сплит dev/test
 python scripts/enrich_gold.py --dsn "$DSN"             # chunk_id в разметку
@@ -331,7 +331,7 @@ python scripts/eval.py --dsn "$DSN" --split test       # цифры для сл�
 | `reports/eval_test.json` | `python scripts/eval.py --dsn "$DSN" --split test` |
 | `reports/index_report.json` | `python scripts/index_corpus.py --corpus data/corpus --dsn "$DSN"` |
 
-`tests/test_fusion.py` печатает результат в stdout (21 проверка) — он
+`tests/test_fusion.py` печатает результат в stdout (22 проверки) — он
 запускается без БД и потому не пишет JSON.
 
 ---
